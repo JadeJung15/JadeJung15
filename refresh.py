@@ -21,7 +21,10 @@ def videos():
         vid = item.findtext('{*}videoId')
         if not re.fullmatch(r'[\w-]{11}', vid, re.ASCII):
             raise ValueError('Invalid video ID')
-        title = html.escape(item.findtext('{*}title').split('｜')[0])
+        raw_title = (item.findtext('{*}title') or '').strip()
+        if not raw_title:
+            raise ValueError('Missing video title')
+        title = html.escape(raw_title.partition('｜')[0].strip() or raw_title)
         cells.append(f'<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v={vid}"><img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" width="100%" alt=""><br>{title}</a></td>')
     if len(cells) != 3:
         raise ValueError('Incomplete feed')
