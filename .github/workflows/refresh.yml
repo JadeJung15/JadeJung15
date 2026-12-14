@@ -1,0 +1,25 @@
+name: Refresh Jade profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 9 * * *'
+permissions:
+  contents: write
+concurrency: jade-profile-refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - id: feeds
+        run: python3 refresh.py
+      - if: success() || failure()
+        run: |
+          git add README.md assets/activity.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh SunoFox releases and contribution calendar"
+            git push
+          fi

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 76">
+ <rect width="800" height="76" rx="12" fill="#201d38"/>
+ <g transform="translate(15 13) scale(3)" fill="#ff91b4">
+  <path d="M1 1h2v2h2v2h6V3h2V1h2v9h-2v2h-2v2H5v-2H3v-2H1Z"/>
+  <path fill="#ffe6cf" d="M1 9h4v1h6V9h4v1h-2v2h-2v2H5v-2H3v-2H1Z"/>
+  <path fill="#312040" d="M4 7h2v2H4zm6 1h3v1h-3zm-3 3h2v1H7Z"/>
+  <animateTransform attributeName="transform" additive="sum" type="translate" values="0 0;0 -1;0 0" dur="2.4s" repeatCount="indefinite"/>
+ </g>
+ <text x="82" y="46" fill="#ffd2e1" font-family="monospace" font-size="25" textLength="600" lengthAdjust="spacingAndGlyphs">Building tools to reduce repetitive work.</text>
+ <g transform="translate(691 0)"><rect width="750" height="76" fill="#201d38"/><rect y="23" width="3" height="31" fill="#ffabbd"/>
+ <animateTransform attributeName="transform" type="translate" values="80 0;691 0;691 0;80 0" keyTimes="0;0.34;0.96;1" dur="11s" repeatCount="indefinite"/></g>
+</svg>
