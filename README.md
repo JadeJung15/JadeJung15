@@ -1,20 +1,34 @@
-<a href="https://jadejung15.github.io/SNFX-World/"><img src="assets/world/jade.svg" width="100%" alt="Hi, I’m Jade! Level 1 Earthling. Meet my four pixel pals in SNFX World."></a>
+<a href="https://jadejung15.github.io/SNFX-World/"><img src="assets/studio/studio.svg" width="100%" alt="Jade’s Studio · Bori plays piano, Nabi codes, Mochi listens and Dubu sleeps. Visit SNFX World."></a>
 
-🐣 I’m a little Earthling learning to vibe code. I wanted to teach my computer to do the boring bits. Somehow I taught a fox to eat strawberries. 🍓
+<p align="center"><b>Hi, I’m Jade.</b> Level 1 Earthling. 🐣<br>I started vibe coding to save time.<br>Now I teach a fox to play piano.</p>
 
-### 🌏 [SNFX World](https://jadejung15.github.io/SNFX-World/)
+<p align="center"><b><a href="https://jadejung15.github.io/SNFX-World/">SNFX World</a></b> · Pixel art for your README</p>
 
-Turn your public repos into a village, raise a pet with commits, or put on a record in Bori’s room. Pick a scene for your README.
+<p align="center"><a href="https://jadejung15.github.io/SNFX-World/profile/"><img src="assets/studio/village.svg" width="32%" alt="Village · Build a town from your repositories"></a>&nbsp;<a href="https://jadejung15.github.io/SNFX-World/pet/"><img src="assets/studio/pet.svg" width="32%" alt="Pet · Raise a friend with your commits"></a>&nbsp;<a href="https://jadejung15.github.io/SNFX-World/room/"><img src="assets/studio/room.svg" width="32%" alt="Room · Preview the room editor"></a></p>
 
-<p align="center">
-<a href="https://jadejung15.github.io/SNFX-World/profile/"><img src="assets/world/profile.svg" width="32%" alt="Village · Turn your public repositories into little houses"></a>&nbsp;<a href="https://jadejung15.github.io/SNFX-World/pet/"><img src="assets/world/pet.svg" width="32%" alt="Pet · Raise a pixel friend with public commits"></a>&nbsp;<a href="https://jadejung15.github.io/SNFX-World/room/"><img src="assets/world/room.svg" width="32%" alt="Room preview · Let it snow and put on a record"></a>
-</p>
+<p align="center"><sub><a href="https://jadejung15.github.io/SNFX-World/?lang=en">EN</a> &nbsp;·&nbsp; <a href="https://jadejung15.github.io/SNFX-World/?lang=ko">한국어</a> &nbsp;·&nbsp; <a href="https://jadejung15.github.io/SNFX-World/?lang=ja">日本語</a> &nbsp;·&nbsp; <a href="https://github.com/JadeJung15/SNFX-World">GitHub</a> &nbsp;·&nbsp; Room preview</sub></p>
 
-<p align="center">
-<a href="https://jadejung15.github.io/SNFX-World/?lang=en"><b>Enter the world</b></a> · <a href="https://jadejung15.github.io/SNFX-World/?lang=ko">한국어</a> · <a href="https://jadejung15.github.io/SNFX-World/?lang=ja">日本語</a> · <a href="https://github.com/JadeJung15/SNFX-World">Source code</a>
-</p>
+<a href="https://www.youtube.com/@SunoFox"><img src="assets/studio/radio.svg" width="100%" alt="SunoFox on YouTube · Play my latest songs"></a>
 
-🛏️ **Room is in preview.** Bori’s still unpacking. The garden, aquarium, café, train, sky and farm are in the works.
+<!-- releases -->
+<table><tr>
+<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=95y2_JTwp9Y"><img src="https://i.ytimg.com/vi/95y2_JTwp9Y/mqdefault.jpg" width="100%" alt=""><br>정오엔 날지 말라고? 그래서 표지판을 뒤집었다</a></td>
+<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ebOeyC5pG24"><img src="https://i.ytimg.com/vi/ebOeyC5pG24/mqdefault.jpg" width="100%" alt=""><br>내 등을 밟고 가 — Walk Over Me</a></td>
+<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=k2fasTKrLfM"><img src="https://i.ytimg.com/vi/k2fasTKrLfM/mqdefault.jpg" width="100%" alt=""><br>가짜 천국 — FALSE HEAVEN</a></td>
+</tr></table>
+<!-- /releases -->
+
+I build **Codex skills** for jobs I keep repeating. At the [Agent Observatory](https://7checkfox.com/), I’m testing whether two AI agents remember yesterday’s conversation.
+
+<details>
+<summary>🌱 My contribution garden</summary>
+
+<img src="assets/activity.svg" width="100%" alt="My GitHub contribution calendar, recent streak and activity milestones">
+
+</details>
+
+<details>
+<summary>🍓 Studio drawer · pets, tools &amp; banners</summary>
 
 <details>
 <summary>🍓 Join Bori, Nabi, Mochi and Dubu for a picnic</summary>
@@ -43,38 +57,12 @@ Turn your public repos into a village, raise a pet with commits, or put on a rec
 
 </details>
 
-### 🌱 What I’m tinkering with
-
-**🎧 [SunoFox](https://sunofox.com/)** · I follow a line of lyrics from the first melody to the artwork on YouTube.
-
-**🧩 Codex skills** · My favorite kind of tool remembers exactly where I left off yesterday.
-
-**🔭 [Agent Observatory](https://7checkfox.com/)** · If two AI agents meet again tomorrow, will they remember today’s conversation?
-
-### 🎶 SunoFox jukebox
-
-<a href="https://www.youtube.com/@SunoFox"><img src="assets/jukebox.svg" width="100%" alt="SunoFox on YouTube · A pink fox wearing headphones beside a spinning record"></a>
-
-Pick a song from my three latest releases. 🎧
-
-<!-- releases -->
-<table><tr>
-<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=95y2_JTwp9Y"><img src="https://i.ytimg.com/vi/95y2_JTwp9Y/mqdefault.jpg" width="100%" alt=""><br>정오엔 날지 말라고? 그래서 표지판을 뒤집었다</a></td>
-<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ebOeyC5pG24"><img src="https://i.ytimg.com/vi/ebOeyC5pG24/mqdefault.jpg" width="100%" alt=""><br>내 등을 밟고 가 — Walk Over Me</a></td>
-<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=k2fasTKrLfM"><img src="https://i.ytimg.com/vi/k2fasTKrLfM/mqdefault.jpg" width="100%" alt=""><br>가짜 천국 — FALSE HEAVEN</a></td>
-</tr></table>
-<!-- /releases -->
-
 <details>
 <summary>🎹 Take a peek at my moonlit studio</summary>
 
 <img src="assets/studio.jpg" width="100%" alt="Moonlit music library with a piano and a ribbon of pink notes">
 
 </details>
-
-### 🌷 My little contribution garden
-
-<img src="assets/activity.svg" width="100%" alt="My GitHub contribution calendar, recent streak and activity milestones">
 
 <details>
 <summary>🐾 My tiny quest log · 4/5 personal milestones</summary>
@@ -83,11 +71,11 @@ Pick a song from my three latest releases. 🎧
 
 <img src="assets/quest.svg" width="100%" alt="Level 1 · Earthling. Four of five stars earned. Next up is Level 2 · Curious Fox.">
 
-| Trail | Little steps so far | Next up |
-| --- | --- | --- |
-| 🎧 SunoFox | 2/2 · Share a song and keep the gallery fresh | Pick a favorite behind-the-scenes moment |
-| 🧩 Codex skills | 1/2 · Teach a tool to remember a step | Share a tiny example anyone can try |
-| 🔭 Agent Observatory | 1/1 · Open the observatory | Write a field note about a surprising conversation |
+**🎧 SunoFox** · 2/2 · Share a song and keep the gallery fresh.<br>Next up — Pick a favorite behind-the-scenes moment.
+
+**🧩 Codex skills** · 1/2 · Teach a tool to remember a step.<br>Next up — Share a tiny example anyone can try.
+
+**🔭 Agent Observatory** · 1/1 · Open the observatory.<br>Next up — Write a field note about a surprising conversation.
 
 Each star is something I tried for the first time. One more and I’ll be a **Level 2 · Curious Fox**! 🐣
 
@@ -101,12 +89,6 @@ Each star is something I tried for the first time. One more and I’ll be a **Le
 ![Git](https://img.shields.io/badge/Git-814565?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-814565?style=for-the-badge&logo=githubactions&logoColor=white) ![SVG](https://img.shields.io/badge/SVG-814565?style=for-the-badge&logo=svg&logoColor=white)
 
 </details>
-
-### 💌 Say hi from your corner of Earth
-
-- **Websites:** [![7checkfox.com](https://img.shields.io/badge/7checkfox.com-904765?style=for-the-badge)](https://7checkfox.com/) [![SunoFox](https://img.shields.io/badge/SunoFox-904765?style=for-the-badge)](https://sunofox.com/)
-- **Social:** [![YouTube](https://img.shields.io/badge/YouTube-904765?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SunoFox) [![Instagram](https://img.shields.io/badge/Instagram-904765?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sunofox_/) [![Threads](https://img.shields.io/badge/Threads-904765?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@sunofox_) [![X](https://img.shields.io/badge/X-904765?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sunofox_)
-- **Email:** [![Email](https://img.shields.io/badge/Email-904765?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sunofox.official@gmail.com) [sunofox.official@gmail.com](mailto:sunofox.official@gmail.com)
 
 <details>
 <summary>🌙 Visit the fox arcade · 15 animated banners</summary>
@@ -134,6 +116,10 @@ Each star is something I tried for the first time. One more and I’ll be a **Le
 
 </details>
 
-I saved you a seat by the piano. What are you making? **ฅ^•ﻌ•^ฅ**
+</details>
 
-![Profile views](https://komarev.com/ghpvc/?username=JadeJung15&label=Profile%20views&color=915780&style=flat-square)
+<p align="center"><img src="assets/studio/river.svg" width="100%" alt="The last lights across the river at the end of the night."></p>
+
+<p align="center"><b>I saved you a seat by the piano. ฅ^•ﻌ•^ฅ</b><br><sub><a href="https://sunofox.com/">SunoFox</a> · <a href="https://www.youtube.com/@SunoFox">YouTube</a> · <a href="https://www.instagram.com/sunofox_/">Instagram</a> · <a href="https://www.threads.com/@sunofox_">Threads</a> · <a href="https://x.com/sunofox_">X</a> · <a href="mailto:sunofox.official@gmail.com">Email</a></sub></p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=JadeJung15&amp;label=Profile%20views&amp;color=915780&amp;style=flat-square" alt="Profile views"></p>
