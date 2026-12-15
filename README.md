@@ -55,7 +55,20 @@ One more step to **Level 2 · Curious Fox**. Each sprout is something I tried fo
 - **Social:** [![YouTube](https://img.shields.io/badge/YouTube-904765?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SunoFox) [![Instagram](https://img.shields.io/badge/Instagram-904765?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sunofox_/) [![Threads](https://img.shields.io/badge/Threads-904765?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@sunofox_) [![X](https://img.shields.io/badge/X-904765?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sunofox_)
 - **Email:** [![Email](https://img.shields.io/badge/Email-904765?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sunofox.official@gmail.com) [sunofox.official@gmail.com](mailto:sunofox.official@gmail.com)
 
-<img src=".github/readme-fox.svg" width="100%" alt="A little fox sends a pink heart into the night sky">
+### 🌙 My little fox arcade
+
+Each fox guards a different project. The first 14 are private, so you’ll need access to peek inside. The heart leads to this profile’s home. 💗
+
+<p align="center">
+  <a href="https://github.com/JadeJung15/sunofox-manager-engine"><img src="assets/foxes/fox-studio.svg" alt="Fox Studio · Production planner (private)" width="49%"></a> <a href="https://github.com/JadeJung15/sunofox-song-engine"><img src="assets/foxes/song-lab.svg" alt="Song Lab · Songwriting (private)" width="49%"></a><br>
+  <a href="https://github.com/JadeJung15/sunofox-visual-engine"><img src="assets/foxes/frames.svg" alt="Frame by Frame · Music video production (private)" width="49%"></a> <a href="https://github.com/JadeJung15/sunofox-visual-engine-skill"><img src="assets/foxes/cue.svg" alt="Director’s Cue · Visual workflow (private)" width="49%"></a><br>
+  <a href="https://github.com/JadeJung15/sunofox-thumbnail-engine"><img src="assets/foxes/cover-art.svg" alt="Cover Art · Thumbnails (private)" width="49%"></a> <a href="https://github.com/JadeJung15/sunofox-upload-engine"><img src="assets/foxes/on-air.svg" alt="On Air · Video publishing (private)" width="49%"></a><br>
+  <a href="https://github.com/JadeJung15/sunofox-sns-engine"><img src="assets/foxes/short-cuts.svg" alt="Short Cuts · Vertical videos (private)" width="49%"></a> <a href="https://github.com/JadeJung15/moonfox-idle"><img src="assets/foxes/moonfox.svg" alt="Moonfox · Idle game (private)" width="49%"></a><br>
+  <a href="https://github.com/JadeJung15/agent-observatory"><img src="assets/foxes/observatory.svg" alt="Observatory · AI conversations (private)" width="49%"></a> <a href="https://github.com/JadeJung15/myhomestep-research"><img src="assets/foxes/field-notes.svg" alt="Field Notes · Housing research (private)" width="49%"></a><br>
+  <a href="https://github.com/JadeJung15/myhomestep"><img src="assets/foxes/first-home.svg" alt="First Home · Moving planner (private)" width="49%"></a> <a href="https://github.com/JadeJung15/myhomestep-v2"><img src="assets/foxes/home-studio.svg" alt="Home Studio · Design studies (private)" width="49%"></a><br>
+  <a href="https://github.com/JadeJung15/company-codex-operations"><img src="assets/foxes/ops-desk.svg" alt="Ops Desk · Operations (private)" width="49%"></a> <a href="https://github.com/JadeJung15/webling-team-tools"><img src="assets/foxes/team-tools.svg" alt="Team Tools · Everyday helpers (private)" width="49%"></a><br>
+  <a href="https://github.com/JadeJung15/JadeJung15"><img src=".github/readme-fox.svg" alt="See you soon! · Jade’s profile repository" width="100%"></a>
+</p>
 
 I saved you a seat by the piano. Come back and tell me what you’re making. **ฅ^•ﻌ•^ฅ**
 
