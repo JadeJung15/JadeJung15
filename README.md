@@ -10,6 +10,8 @@
 
 <a href="https://www.youtube.com/@SunoFox"><img src="assets/studio/radio.svg" width="100%" alt="SunoFox on YouTube · Play my latest songs"></a>
 
+<p align="center"><a href="https://sunofox.com/"><img src="assets/badges/sunofox-home.svg" width="150" height="36" alt="Visit SunoFox.com"></a></p>
+
 <!-- releases -->
 <table><tr>
 <td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=95y2_JTwp9Y"><img src="https://i.ytimg.com/vi/95y2_JTwp9Y/mqdefault.jpg" width="100%" alt=""><br>정오엔 날지 말라고? 그래서 표지판을 뒤집었다</a></td>
