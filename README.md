@@ -1,24 +1,34 @@
-<img src="assets/studio.jpg" width="100%" alt="Moonlit music library with a piano and a ribbon of pink notes">
+<a href="https://jadejung15.github.io/SNFX-World/"><img src="assets/world/jade.svg" width="100%" alt="Hi, I’m Jade! Level 1 Earthling. Meet my four pixel pals in SNFX World."></a>
 
-# Hi, I'm Jade 🦊
+🐣 I’m a little Earthling learning to vibe code. I wanted to teach my computer to do the boring bits. Somehow I taught a fox to eat strawberries. 🍓
 
-<img src="assets/intro.svg" width="100%" alt="Level 1 Earthling · Learning to vibe code">
+### 🌏 [SNFX World](https://jadejung15.github.io/SNFX-World/)
 
-🐣 Just a little Earthling learning to vibe code. The second time I do a task, I start wondering if I can teach my computer to do it.
+Turn your public repos into a village, raise a pet with commits, or put on a record in Bori’s room. Pick a scene for your README.
+
+<p align="center">
+<a href="https://jadejung15.github.io/SNFX-World/profile/"><img src="assets/world/profile.svg" width="32%" alt="Village · Turn your public repositories into little houses"></a>&nbsp;<a href="https://jadejung15.github.io/SNFX-World/pet/"><img src="assets/world/pet.svg" width="32%" alt="Pet · Raise a pixel friend with public commits"></a>&nbsp;<a href="https://jadejung15.github.io/SNFX-World/room/"><img src="assets/world/room.svg" width="32%" alt="Room preview · Let it snow and put on a record"></a>
+</p>
+
+<p align="center">
+<a href="https://jadejung15.github.io/SNFX-World/?lang=en"><b>Enter the world</b></a> · <a href="https://jadejung15.github.io/SNFX-World/?lang=ko">한국어</a> · <a href="https://jadejung15.github.io/SNFX-World/?lang=ja">日本語</a> · <a href="https://github.com/JadeJung15/SNFX-World">Source code</a>
+</p>
+
+🛏️ **Room is in preview.** Bori’s still unpacking. The garden, aquarium, café, train, sky and farm are in the works.
+
+<details>
+<summary>🍓 Join Bori, Nabi, Mochi and Dubu for a picnic</summary>
 
 <!-- snfx-pet -->
-### 🍓 A picnic with my pixel pals
+<a href="https://jadejung15.github.io/SNFX-World/pet/?pet=fox"><img src="assets/snfx/profile.svg" width="100%" alt="Bori the fox having a strawberry picnic under cherry blossoms."></a>
 
-Bori earns 1 XP for every public commit I make. When I take a couple of days off, Bori gets the blanket. 💤
+<p align="center">Pick a friend to share a strawberry with.</p>
 
-<a href="https://jadejung15.github.io/SNFX-Pet/"><img src="assets/snfx/profile.svg" width="100%" alt="Bori the fox having a strawberry picnic under cherry blossoms. Open SNFX-Pet."></a>
-
-<p align="center">Tap a face to play with Bori, Nabi, Mochi or Dubu.</p>
 <p align="center">
-  <a href="https://jadejung15.github.io/SNFX-Pet/?pet=fox"><img src="assets/snfx/fox.svg" height="36" alt="Bori the fox"></a>&nbsp;&nbsp;
-  <a href="https://jadejung15.github.io/SNFX-Pet/?pet=cat"><img src="assets/snfx/cat.svg" height="36" alt="Nabi the cat"></a>&nbsp;&nbsp;
-  <a href="https://jadejung15.github.io/SNFX-Pet/?pet=rabbit"><img src="assets/snfx/rabbit.svg" height="36" alt="Mochi the rabbit"></a>&nbsp;&nbsp;
-  <a href="https://jadejung15.github.io/SNFX-Pet/?pet=puppy"><img src="assets/snfx/puppy.svg" height="36" alt="Dubu the puppy"></a>
+  <a href="https://jadejung15.github.io/SNFX-World/pet/?pet=fox"><img src="assets/snfx/fox.svg" height="36" alt="Bori the fox"></a>&nbsp;&nbsp;
+  <a href="https://jadejung15.github.io/SNFX-World/pet/?pet=cat"><img src="assets/snfx/cat.svg" height="36" alt="Nabi the cat"></a>&nbsp;&nbsp;
+  <a href="https://jadejung15.github.io/SNFX-World/pet/?pet=rabbit"><img src="assets/snfx/rabbit.svg" height="36" alt="Mochi the rabbit"></a>&nbsp;&nbsp;
+  <a href="https://jadejung15.github.io/SNFX-World/pet/?pet=puppy"><img src="assets/snfx/puppy.svg" height="36" alt="Dubu the puppy"></a>
 </p>
 
 <p align="center">
@@ -28,30 +38,18 @@ Bori earns 1 XP for every public commit I make. When I take a couple of days off
 <p align="center"><a href="https://jadejung15.github.io/SNFX-Pet/">Adopt a pet</a> · <a href="https://jadejung15.github.io/SNFX-Profile/">Build a village</a> · <a href="https://github.com/JadeJung15/SNFX-Pet">SNFX-Pet on GitHub</a></p>
 
 <sub>Picnic snapshot · 2026-12-15</sub>
+
 <!-- /snfx-pet -->
 
-### 🌱 What I'm tinkering with
+</details>
 
-**🎧 [SunoFox](https://sunofox.com/)**<br>
-Sometimes a song starts with a single line. I follow it all the way to the music, the artwork, and the tiny thumbnail you see on YouTube.
+### 🌱 What I’m tinkering with
 
-**🧩 Codex skills**<br>
-“Wait… where did I leave off?” I make little tools that remember the last step, check my work, and tell me what still needs a human.
+**🎧 [SunoFox](https://sunofox.com/)** · I follow a line of lyrics from the first melody to the artwork on YouTube.
 
-**🔭 [Agent Observatory](https://7checkfox.com/)**<br>
-If two AI agents meet again tomorrow, will they remember what they talked about today? I built a little observatory to find out.
+**🧩 Codex skills** · My favorite kind of tool remembers exactly where I left off yesterday.
 
-### 🐾 My tiny quest log
-
-<img src="assets/quest.svg" width="100%" alt="Level 1 · Earthling. Four of five stars earned. Next up is Level 2 · Curious Fox.">
-
-| Trail | Little steps so far | Next up |
-| --- | --- | --- |
-| 🎧 SunoFox | 2/2 · Share a song and keep the gallery fresh | Pick a favorite behind-the-scenes moment |
-| 🧩 Codex skills | 1/2 · Teach a tool to remember a step | Share a tiny example anyone can try |
-| 🔭 Agent Observatory | 1/1 · Open the observatory | Write a field note about a surprising conversation |
-
-Each star is something I tried for the first time. One more and I’ll be a **Level 2 · Curious Fox**! 🐣
+**🔭 [Agent Observatory](https://7checkfox.com/)** · If two AI agents meet again tomorrow, will they remember today’s conversation?
 
 ### 🎶 SunoFox jukebox
 
@@ -67,15 +65,42 @@ Pick a song from my three latest releases. 🎧
 </tr></table>
 <!-- /releases -->
 
-### 🎒 In my backpack
+<details>
+<summary>🎹 Take a peek at my moonlit studio</summary>
+
+<img src="assets/studio.jpg" width="100%" alt="Moonlit music library with a piano and a ribbon of pink notes">
+
+</details>
+
+### 🌷 My little contribution garden
+
+<img src="assets/activity.svg" width="100%" alt="My GitHub contribution calendar, recent streak and activity milestones">
+
+<details>
+<summary>🐾 My tiny quest log · 4/5 personal milestones</summary>
+
+<img src="assets/intro.svg" width="100%" alt="Level 1 Earthling · Learning to vibe code">
+
+<img src="assets/quest.svg" width="100%" alt="Level 1 · Earthling. Four of five stars earned. Next up is Level 2 · Curious Fox.">
+
+| Trail | Little steps so far | Next up |
+| --- | --- | --- |
+| 🎧 SunoFox | 2/2 · Share a song and keep the gallery fresh | Pick a favorite behind-the-scenes moment |
+| 🧩 Codex skills | 1/2 · Teach a tool to remember a step | Share a tiny example anyone can try |
+| 🔭 Agent Observatory | 1/1 · Open the observatory | Write a field note about a surprising conversation |
+
+Each star is something I tried for the first time. One more and I’ll be a **Level 2 · Curious Fox**! 🐣
+
+</details>
+
+<details>
+<summary>🎒 In my backpack</summary>
 
 ![Python](https://img.shields.io/badge/Python-514675?style=for-the-badge&logo=python&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-514675?style=for-the-badge) ![FFmpeg](https://img.shields.io/badge/FFmpeg-514675?style=for-the-badge&logo=ffmpeg&logoColor=white)
 
 ![Git](https://img.shields.io/badge/Git-814565?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-814565?style=for-the-badge&logo=githubactions&logoColor=white) ![SVG](https://img.shields.io/badge/SVG-814565?style=for-the-badge&logo=svg&logoColor=white)
 
-### 🌷 My little contribution garden
-
-<img src="assets/activity.svg" width="100%" alt="My GitHub contribution calendar, recent streak and activity milestones">
+</details>
 
 ### 💌 Say hi from your corner of Earth
 
@@ -121,6 +146,6 @@ Follow the bridges and tap a building to visit its project. The first 14 project
 
 </details>
 
-I saved you a seat by the piano. Come back and tell me what you’re making. **ฅ^•ﻌ•^ฅ**
+I saved you a seat by the piano. What are you making? **ฅ^•ﻌ•^ฅ**
 
 ![Profile views](https://komarev.com/ghpvc/?username=JadeJung15&label=Profile%20views&color=915780&style=flat-square)
