@@ -55,6 +55,8 @@ One more step to **Level 2 · Curious Fox**. Each sprout is something I tried fo
 - **Social:** [![YouTube](https://img.shields.io/badge/YouTube-904765?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SunoFox) [![Instagram](https://img.shields.io/badge/Instagram-904765?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sunofox_/) [![Threads](https://img.shields.io/badge/Threads-904765?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@sunofox_) [![X](https://img.shields.io/badge/X-904765?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sunofox_)
 - **Email:** [![Email](https://img.shields.io/badge/Email-904765?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sunofox.official@gmail.com) [sunofox.official@gmail.com](mailto:sunofox.official@gmail.com)
 
-Thanks for stopping by. Have a tiny fox for the road. **ฅ^•ﻌ•^ฅ**
+<img src=".github/readme-fox.svg" width="100%" alt="A little fox sends a pink heart into the night sky">
+
+I saved you a seat by the piano. Come back and tell me what you’re making. **ฅ^•ﻌ•^ฅ**
 
 ![Profile views](https://komarev.com/ghpvc/?username=JadeJung15&label=Profile%20views&color=915780&style=flat-square)
