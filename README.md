@@ -48,10 +48,10 @@ I build **Codex skills** for jobs I keep repeating. At the Agent Observatory, I�
 </p>
 
 <p align="center">
-<a href="https://github.com/JadeJung15/SNFX-Pet"><img src="assets/snfx/home-1.svg" width="32%" alt="SNFX-Pet"></a><a href="https://github.com/JadeJung15/SNFX-Profile"><img src="assets/snfx/home-2.svg" width="32%" alt="SNFX-Profile"></a><a href="https://github.com/JadeJung15/JadeJung15"><img src="assets/snfx/home-3.svg" width="32%" alt="JadeJung15"></a>
+<a href="https://github.com/JadeJung15/SNFX-World/tree/main/pet"><img src="assets/snfx/home-1.svg" width="32%" alt="SNFX-Pet"></a><a href="https://github.com/JadeJung15/SNFX-World/tree/main/profile"><img src="assets/snfx/home-2.svg" width="32%" alt="SNFX-Profile"></a><a href="https://github.com/JadeJung15/JadeJung15"><img src="assets/snfx/home-3.svg" width="32%" alt="JadeJung15"></a>
 </p>
 
-<p align="center"><a href="https://jadejung15.github.io/SNFX-Pet/">Adopt a pet</a> · <a href="https://jadejung15.github.io/SNFX-Profile/">Build a village</a> · <a href="https://github.com/JadeJung15/SNFX-Pet">SNFX-Pet on GitHub</a></p>
+<p align="center"><a href="https://jadejung15.github.io/SNFX-World/pet/">Adopt a pet</a> · <a href="https://jadejung15.github.io/SNFX-World/profile/">Build a village</a> · <a href="https://github.com/JadeJung15/SNFX-World">SNFX World on GitHub</a></p>
 
 <sub>Picnic snapshot · 2026-12-15</sub>
 
