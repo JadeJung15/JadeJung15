@@ -6,7 +6,7 @@
   <path fill="#312040" d="M4 7h2v2H4zm6 1h3v1h-3zm-3 3h2v1H7Z"/>
   <animateTransform attributeName="transform" additive="sum" type="translate" values="0 0;0 -1;0 0" dur="2.4s" repeatCount="indefinite"/>
  </g>
- <text x="82" y="46" fill="#ffd2e1" font-family="monospace" font-size="25" textLength="600" lengthAdjust="spacingAndGlyphs">Building tools to reduce repetitive work.</text>
+ <text x="82" y="46" fill="#ffd2e1" font-family="monospace" font-size="25" textLength="600" lengthAdjust="spacingAndGlyphs">Level 1 Earthling · Learning to vibe code</text>
  <g transform="translate(691 0)"><rect width="750" height="76" fill="#201d38"/><rect y="23" width="3" height="31" fill="#ffabbd"/>
  <animateTransform attributeName="transform" type="translate" values="80 0;691 0;691 0;80 0" keyTimes="0;0.34;0.96;1" dur="11s" repeatCount="indefinite"/></g>
 </svg>
