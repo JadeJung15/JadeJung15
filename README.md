@@ -19,7 +19,7 @@ If two AI agents meet again tomorrow, will they remember what they talked about 
 
 ### 🐾 My tiny quest log
 
-**Level 1 · Earthling**　🌱🌱🌱🌱○　**4 of 5 little steps**
+<img src="assets/quest.svg" width="100%" alt="Level 1 · Earthling. Four of five stars earned. Next up is Level 2 · Curious Fox.">
 
 | Trail | Little steps so far | Next up |
 | --- | --- | --- |
@@ -27,9 +27,13 @@ If two AI agents meet again tomorrow, will they remember what they talked about 
 | 🧩 Codex skills | 1/2 · Teach a tool to remember a step | Share a tiny example anyone can try |
 | 🔭 Agent Observatory | 1/1 · Open the observatory | Write a field note about a surprising conversation |
 
-One more step to **Level 2 · Curious Fox**. Each sprout is something I tried for the first time. 🐣
+Each star is something I tried for the first time. One more and I’ll be a **Level 2 · Curious Fox**! 🐣
 
-### 🎶 Fresh from [SunoFox](https://www.youtube.com/@SunoFox)
+### 🎶 SunoFox jukebox
+
+<a href="https://www.youtube.com/@SunoFox"><img src="assets/jukebox.svg" width="100%" alt="SunoFox on YouTube · A pink fox wearing headphones beside a spinning record"></a>
+
+Pick a song from my three latest releases. 🎧
 
 <!-- releases -->
 <table><tr>
@@ -55,9 +59,20 @@ One more step to **Level 2 · Curious Fox**. Each sprout is something I tried fo
 - **Social:** [![YouTube](https://img.shields.io/badge/YouTube-904765?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SunoFox) [![Instagram](https://img.shields.io/badge/Instagram-904765?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sunofox_/) [![Threads](https://img.shields.io/badge/Threads-904765?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@sunofox_) [![X](https://img.shields.io/badge/X-904765?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sunofox_)
 - **Email:** [![Email](https://img.shields.io/badge/Email-904765?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sunofox.official@gmail.com) [sunofox.official@gmail.com](mailto:sunofox.official@gmail.com)
 
-### 🌙 My little fox arcade
+### 🗺️ My little fox village
 
-Each fox guards a different project. The first 14 are private, so you’ll need access to peek inside. The heart leads to this profile’s home. 💗
+Follow the bridges and tap a building to visit its project. The first 14 projects are private, so you’ll need access to peek inside. The pink heart takes you home to this profile’s public repo. 💗
+
+<p align="center">
+<a href="https://github.com/JadeJung15/sunofox-manager-engine"><img src="assets/village/fox-studio.svg" width="33%" alt="Fox Studio · Production planner (private)"></a><a href="https://github.com/JadeJung15/sunofox-song-engine"><img src="assets/village/song-lab.svg" width="33%" alt="Song Lab · Songwriting (private)"></a><a href="https://github.com/JadeJung15/sunofox-visual-engine"><img src="assets/village/frames.svg" width="33%" alt="Frame by Frame · Music video production (private)"></a><br>
+<a href="https://github.com/JadeJung15/sunofox-visual-engine-skill"><img src="assets/village/cue.svg" width="33%" alt="Director’s Cue · Visual workflow (private)"></a><a href="https://github.com/JadeJung15/sunofox-thumbnail-engine"><img src="assets/village/cover-art.svg" width="33%" alt="Cover Art · Thumbnails (private)"></a><a href="https://github.com/JadeJung15/sunofox-upload-engine"><img src="assets/village/on-air.svg" width="33%" alt="On Air · Video publishing (private)"></a><br>
+<a href="https://github.com/JadeJung15/sunofox-sns-engine"><img src="assets/village/short-cuts.svg" width="33%" alt="Short Cuts · Vertical videos (private)"></a><a href="https://github.com/JadeJung15/moonfox-idle"><img src="assets/village/moonfox.svg" width="33%" alt="Moonfox · Idle game (private)"></a><a href="https://github.com/JadeJung15/agent-observatory"><img src="assets/village/observatory.svg" width="33%" alt="Observatory · AI conversations (private)"></a><br>
+<a href="https://github.com/JadeJung15/myhomestep-research"><img src="assets/village/field-notes.svg" width="33%" alt="Field Notes · Housing research (private)"></a><a href="https://github.com/JadeJung15/myhomestep"><img src="assets/village/first-home.svg" width="33%" alt="First Home · Moving planner (private)"></a><a href="https://github.com/JadeJung15/myhomestep-v2"><img src="assets/village/home-studio.svg" width="33%" alt="Home Studio · Design studies (private)"></a><br>
+<a href="https://github.com/JadeJung15/company-codex-operations"><img src="assets/village/ops-desk.svg" width="33%" alt="Ops Desk · Operations (private)"></a><a href="https://github.com/JadeJung15/webling-team-tools"><img src="assets/village/team-tools.svg" width="33%" alt="Team Tools · Everyday helpers (private)"></a><a href="https://github.com/JadeJung15/JadeJung15"><img src="assets/village/jade.svg" width="33%" alt="See you soon! · Jade’s profile repository"></a>
+</p>
+
+<details>
+<summary>🌙 Visit the fox arcade · 15 animated banners</summary>
 
 <p align="center">
   <a href="https://github.com/JadeJung15/sunofox-manager-engine"><img src="assets/foxes/fox-studio.svg" alt="Fox Studio · Production planner (private)" width="49%"></a> <a href="https://github.com/JadeJung15/sunofox-song-engine"><img src="assets/foxes/song-lab.svg" alt="Song Lab · Songwriting (private)" width="49%"></a><br>
@@ -69,6 +84,18 @@ Each fox guards a different project. The first 14 are private, so you’ll need 
   <a href="https://github.com/JadeJung15/company-codex-operations"><img src="assets/foxes/ops-desk.svg" alt="Ops Desk · Operations (private)" width="49%"></a> <a href="https://github.com/JadeJung15/webling-team-tools"><img src="assets/foxes/team-tools.svg" alt="Team Tools · Everyday helpers (private)" width="49%"></a><br>
   <a href="https://github.com/JadeJung15/JadeJung15"><img src=".github/readme-fox.svg" alt="See you soon! · Jade’s profile repository" width="100%"></a>
 </p>
+
+</details>
+
+<details>
+<summary>🐾 Where did the fox go?</summary>
+
+<p align="center">
+  <img src="assets/nap.svg" width="180" alt="A tiny pink fox asleep on its tail"><br>
+  <em>Shh… I’m testing sleep mode. 💤</em>
+</p>
+
+</details>
 
 I saved you a seat by the piano. Come back and tell me what you’re making. **ฅ^•ﻌ•^ฅ**
 
