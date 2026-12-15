@@ -5,16 +5,35 @@ import sys
 import itertools
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+
+
+CHANNEL = 'https://www.youtube.com/feeds/videos.xml?channel_id=UC8M-2aXbknDT3tDcN1PMvuQ'
+CALENDAR = 'https://github.com/users/JadeJung15/contributions'
+MAX_BYTES = 2 * 1024 * 1024
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise ValueError('Unexpected feed redirect')
 
 
 def read(url):
-    with urlopen(Request(url, headers={'User-Agent': 'JadeJung15-profile'}), timeout=25) as response:
-        return response.read().decode('utf8')
+    if url not in (CHANNEL, CALENDAR):
+        raise ValueError('Unexpected feed source')
+    request = Request(url, headers={'User-Agent': 'JadeJung15-profile'})
+    with build_opener(NoRedirect()).open(request, timeout=25) as response:
+        data = response.read(MAX_BYTES + 1)
+    if len(data) > MAX_BYTES:
+        raise ValueError('Oversized feed')
+    return data.decode('utf8')
 
 
 def videos():
-    feed = ET.fromstring(read('https://www.youtube.com/feeds/videos.xml?channel_id=UC8M-2aXbknDT3tDcN1PMvuQ'))
+    text = read(CHANNEL)
+    if re.search(r'<!\s*(DOCTYPE|ENTITY)', text, re.I):
+        raise ValueError('Unsupported XML declaration')
+    feed = ET.fromstring(text)
     entries = sorted(feed.findall('{*}entry'), key=lambda e: e.findtext('{*}published'), reverse=True)
     cells = []
     for item in entries[:3]:
@@ -37,7 +56,7 @@ def videos():
 
 
 def activity():
-    page = read('https://github.com/users/JadeJung15/contributions')
+    page = read(CALENDAR)
     counts = dict(re.findall(r'for="(contribution-day-component-[^"]+)"[^>]*>(No|[\d,]+) contributions? on', page))
     days = sorted(re.findall(r'data-date="([\d-]+)"[^>]*id="(contribution-day-component-(\d)-\d+)"[^>]*data-level="(\d)"', page))
     if len(days) < 350:
@@ -63,9 +82,9 @@ def activity():
         import math
         points = [(-10,150)] + [tuple(map(float, point.split(','))) for point in route] + [(815,150)]
         distances = [0.]
-        for a,b in zip(points,points[1:]):
+        for a,b in itertools.pairwise(points):
             distances.append(distances[-1]+math.dist(a,b))
-        for point,d in zip(points[1:-1],distances[1:-1]):
+        for point,d in zip(points[1:-1], distances[1:-1], strict=True):
             x,y = point
             t = d/distances[-1]
             svg.append(f'<rect x="{x-5.5}" y="{y-5.5}" width="11" height="11" rx="3" fill="#383452" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;{t};1" calcMode="discrete" dur="24s" begin="-1s" repeatCount="indefinite"/></rect>')

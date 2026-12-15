@@ -17,6 +17,18 @@ Sometimes a song starts with a single line. I follow it all the way to the music
 **🔭 [Agent Observatory](https://7checkfox.com/)**<br>
 If two AI agents meet again tomorrow, will they remember what they talked about today? I built a little observatory to find out.
 
+### 🐾 My tiny quest log
+
+**Level 1 · Earthling**　🌱🌱🌱🌱○　**4 of 5 little steps**
+
+| Trail | Little steps so far | Next up |
+| --- | --- | --- |
+| 🎧 SunoFox | 2/2 · Share a song and keep the gallery fresh | Pick a favorite behind-the-scenes moment |
+| 🧩 Codex skills | 1/2 · Teach a tool to remember a step | Share a tiny example anyone can try |
+| 🔭 Agent Observatory | 1/1 · Open the observatory | Write a field note about a surprising conversation |
+
+One more step to **Level 2 · Curious Fox**. Each sprout is something I tried for the first time. 🐣
+
 ### 🎶 Fresh from [SunoFox](https://www.youtube.com/@SunoFox)
 
 <!-- releases -->
@@ -30,6 +42,8 @@ If two AI agents meet again tomorrow, will they remember what they talked about 
 ### 🎒 In my backpack
 
 ![Python](https://img.shields.io/badge/Python-514675?style=for-the-badge&logo=python&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-514675?style=for-the-badge) ![FFmpeg](https://img.shields.io/badge/FFmpeg-514675?style=for-the-badge&logo=ffmpeg&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-814565?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-814565?style=for-the-badge&logo=githubactions&logoColor=white) ![SVG](https://img.shields.io/badge/SVG-814565?style=for-the-badge&logo=svg&logoColor=white)
 
 ### 🌷 My little contribution garden
 
