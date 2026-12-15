@@ -6,6 +6,30 @@
 
 🐣 Just a little Earthling learning to vibe code. The second time I do a task, I start wondering if I can teach my computer to do it.
 
+<!-- snfx-pet -->
+### 🍓 A picnic with my pixel pals
+
+Bori earns 1 XP for every public commit I make. When I take a couple of days off, Bori gets the blanket. 💤
+
+<a href="https://jadejung15.github.io/SNFX-Pet/"><img src="assets/snfx/profile.svg" width="100%" alt="Bori the fox having a strawberry picnic under cherry blossoms. Open SNFX-Pet."></a>
+
+<p align="center">Tap a face to play with Bori, Nabi, Mochi or Dubu.</p>
+<p align="center">
+  <a href="https://jadejung15.github.io/SNFX-Pet/?pet=fox"><img src="assets/snfx/fox.svg" height="36" alt="Bori the fox"></a>&nbsp;&nbsp;
+  <a href="https://jadejung15.github.io/SNFX-Pet/?pet=cat"><img src="assets/snfx/cat.svg" height="36" alt="Nabi the cat"></a>&nbsp;&nbsp;
+  <a href="https://jadejung15.github.io/SNFX-Pet/?pet=rabbit"><img src="assets/snfx/rabbit.svg" height="36" alt="Mochi the rabbit"></a>&nbsp;&nbsp;
+  <a href="https://jadejung15.github.io/SNFX-Pet/?pet=puppy"><img src="assets/snfx/puppy.svg" height="36" alt="Dubu the puppy"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/JadeJung15/SNFX-Pet"><img src="assets/snfx/home-1.svg" width="32%" alt="SNFX-Pet"></a><a href="https://github.com/JadeJung15/SNFX-Profile"><img src="assets/snfx/home-2.svg" width="32%" alt="SNFX-Profile"></a><a href="https://github.com/JadeJung15/JadeJung15"><img src="assets/snfx/home-3.svg" width="32%" alt="JadeJung15"></a>
+</p>
+
+<p align="center"><a href="https://jadejung15.github.io/SNFX-Pet/">Adopt a pet</a> · <a href="https://jadejung15.github.io/SNFX-Profile/">Build a village</a> · <a href="https://github.com/JadeJung15/SNFX-Pet">SNFX-Pet on GitHub</a></p>
+
+<sub>Picnic snapshot · 2026-12-15</sub>
+<!-- /snfx-pet -->
+
 ### 🌱 What I'm tinkering with
 
 **🎧 [SunoFox](https://sunofox.com/)**<br>
