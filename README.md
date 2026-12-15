@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://jadejung15.github.io/SNFX-World/profile/"><img src="assets/studio/village.svg" width="32%" alt="Village · Build a town from your repositories"></a>&nbsp;<a href="https://jadejung15.github.io/SNFX-World/pet/"><img src="assets/studio/pet.svg" width="32%" alt="Pet · Raise a friend with your commits"></a>&nbsp;<a href="https://jadejung15.github.io/SNFX-World/room/"><img src="assets/studio/room.svg" width="32%" alt="Room · Preview the room editor"></a></p>
 
-<p align="center"><sub><a href="https://jadejung15.github.io/SNFX-World/?lang=en">EN</a> &nbsp;·&nbsp; <a href="https://jadejung15.github.io/SNFX-World/?lang=ko">한국어</a> &nbsp;·&nbsp; <a href="https://jadejung15.github.io/SNFX-World/?lang=ja">日本語</a> &nbsp;·&nbsp; <a href="https://github.com/JadeJung15/SNFX-World">GitHub</a> &nbsp;·&nbsp; Room preview</sub></p>
+<p align="center"><a href="https://jadejung15.github.io/SNFX-World/?lang=en"><img src="assets/badges/en.svg" width="69" height="36" alt="English"></a> <a href="https://jadejung15.github.io/SNFX-World/?lang=ko"><img src="assets/badges/ko.svg" width="94" height="36" alt="한국어"></a> <a href="https://jadejung15.github.io/SNFX-World/?lang=ja"><img src="assets/badges/ja.svg" width="94" height="36" alt="日本語"></a> <a href="https://github.com/JadeJung15/SNFX-World"><img src="assets/badges/github.svg" width="102" height="36" alt="SNFX World on GitHub"></a>&nbsp;<a href="https://jadejung15.github.io/SNFX-World/room/"><img src="assets/badges/preview.svg" width="156" height="36" alt="Room preview"></a></p>
 
 <a href="https://www.youtube.com/@SunoFox"><img src="assets/studio/radio.svg" width="100%" alt="SunoFox on YouTube · Play my latest songs"></a>
 
@@ -18,7 +18,7 @@
 </tr></table>
 <!-- /releases -->
 
-I build **Codex skills** for jobs I keep repeating. At the [Agent Observatory](https://7checkfox.com/), I’m testing whether two AI agents remember yesterday’s conversation.
+I build **Codex skills** for jobs I keep repeating. At the Agent Observatory, I’m testing whether two AI agents remember yesterday’s conversation.
 
 <details>
 <summary>🌱 My contribution garden</summary>
@@ -120,6 +120,10 @@ Each star is something I tried for the first time. One more and I’ll be a **Le
 
 <p align="center"><img src="assets/studio/river.svg" width="100%" alt="The last lights across the river at the end of the night."></p>
 
-<p align="center"><b>I saved you a seat by the piano. ฅ^•ﻌ•^ฅ</b><br><sub><a href="https://sunofox.com/">SunoFox</a> · <a href="https://www.youtube.com/@SunoFox">YouTube</a> · <a href="https://www.instagram.com/sunofox_/">Instagram</a> · <a href="https://www.threads.com/@sunofox_">Threads</a> · <a href="https://x.com/sunofox_">X</a> · <a href="mailto:sunofox.official@gmail.com">Email</a></sub></p>
+<p align="center"><b>I saved you a seat by the piano. ฅ^•ﻌ•^ฅ</b></p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=JadeJung15&amp;label=Profile%20views&amp;color=915780&amp;style=flat-square" alt="Profile views"></p>
+<p align="center"><a href="https://7checkfox.com/"><img src="assets/badges/lab.svg" width="154" height="36" alt="7checkfox.com · Agent Observatory"></a> <a href="https://sunofox.com/"><img src="assets/badges/suno.svg" width="106" height="36" alt="SunoFox"></a><br>
+<a href="https://www.youtube.com/@SunoFox"><img src="assets/badges/yt.svg" width="117" height="36" alt="YouTube"></a> <a href="https://www.instagram.com/sunofox_/"><img src="assets/badges/ig.svg" width="133" height="36" alt="Instagram"></a> <a href="https://www.threads.com/@sunofox_"><img src="assets/badges/threads.svg" width="117" height="36" alt="Threads"></a>&nbsp;<a href="https://x.com/sunofox_"><img src="assets/badges/x.svg" width="59" height="36" alt="X · @sunofox_"></a><br>
+<a href="mailto:sunofox.official@gmail.com"><img src="assets/badges/mail.svg" width="253" height="36" alt="Email sunofox.official@gmail.com"></a></p>
+
+<p align="center"><img src="assets/badges/left.svg" width="34" height="34" alt=""> <img src="https://komarev.com/ghpvc/?username=JadeJung15&amp;label=Profile%20views&amp;color=915780&amp;style=flat-square" height="24" alt="Profile views"> <img src="assets/badges/right.svg" width="34" height="34" alt=""></p>
