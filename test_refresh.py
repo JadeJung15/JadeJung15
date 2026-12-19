@@ -40,9 +40,21 @@ class FeedBoundaries(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'redirect'):
             refresh.NoRedirect().redirect_request(None, None, 302, '', {}, 'https://example.org/')
 
+    def test_wrong_final_url_and_status(self):
+        with patch.object(refresh, 'build_opener') as opener:
+            stream = opener.return_value.open.return_value.__enter__.return_value
+            for url, status in [(refresh.CALENDAR, 200), (refresh.CHANNEL, 206)]:
+                stream.geturl.return_value = url
+                stream.status = status
+                with self.assertRaisesRegex(ValueError, 'Unexpected feed response'):
+                    refresh.read(refresh.CHANNEL)
+            stream.read.assert_not_called()
+
     def test_oversize(self):
         with patch.object(refresh, 'build_opener') as opener:
             stream = opener.return_value.open.return_value.__enter__.return_value
+            stream.geturl.return_value = refresh.CHANNEL
+            stream.status = 200
             stream.read.return_value = b'x' * (refresh.MAX_BYTES + 1)
             with self.assertRaisesRegex(ValueError, 'Oversized'):
                 refresh.read(refresh.CHANNEL)
