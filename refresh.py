@@ -23,6 +23,8 @@ def read(url):
         raise ValueError('Unexpected feed source')
     request = Request(url, headers={'User-Agent': 'JadeJung15-profile'})
     with build_opener(NoRedirect()).open(request, timeout=25) as response:
+        if response.geturl() != url or response.status != 200:
+            raise ValueError('Unexpected feed response')
         data = response.read(MAX_BYTES + 1)
     if len(data) > MAX_BYTES:
         raise ValueError('Oversized feed')
