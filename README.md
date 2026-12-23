@@ -24,9 +24,9 @@ GitHub 활동을 작은 마을로 바꿔 보세요. 반려동물을 고르고 �
 
 <!-- releases -->
 <table><tr>
+<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=rnP6VTxe8M8"><img src="https://i.ytimg.com/vi/rnP6VTxe8M8/mqdefault.jpg" width="100%" alt=""><br>내 검술을 모두 읽는 적 앞에서 배운 동작을 버렸다</a></td>
 <td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=uxVL2IvOmZk"><img src="https://i.ytimg.com/vi/uxVL2IvOmZk/mqdefault.jpg" width="100%" alt=""><br>ガラスの街の最後の扉は、私が開ける</a></td>
 <td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=PF7SO93Qx84"><img src="https://i.ytimg.com/vi/PF7SO93Qx84/mqdefault.jpg" width="100%" alt=""><br>날 버린 기사단에게 돌아갔다</a></td>
-<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=95y2_JTwp9Y"><img src="https://i.ytimg.com/vi/95y2_JTwp9Y/mqdefault.jpg" width="100%" alt=""><br>정오엔 날지 말라고? 그래서 표지판을 뒤집었다</a></td>
 </tr></table>
 <!-- /releases -->
 
