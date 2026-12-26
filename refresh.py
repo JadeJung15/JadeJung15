@@ -1,14 +1,11 @@
-"""Refresh the profile from two public feeds. Preserve each last good result on failure."""
-import html
+"""Refresh only the GitHub contribution calendar."""
 import re
-import sys
 import itertools
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
-CHANNEL = 'https://www.youtube.com/feeds/videos.xml?channel_id=UC8M-2aXbknDT3tDcN1PMvuQ'
 CALENDAR = 'https://github.com/users/JadeJung15/contributions'
 MAX_BYTES = 2 * 1024 * 1024
 
@@ -19,7 +16,7 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def read(url):
-    if url not in (CHANNEL, CALENDAR):
+    if url != CALENDAR:
         raise ValueError('Unexpected feed source')
     request = Request(url, headers={'User-Agent': 'JadeJung15-profile'})
     with build_opener(NoRedirect()).open(request, timeout=25) as response:
@@ -29,32 +26,6 @@ def read(url):
     if len(data) > MAX_BYTES:
         raise ValueError('Oversized feed')
     return data.decode('utf8')
-
-
-def videos():
-    text = read(CHANNEL)
-    if re.search(r'<!\s*(DOCTYPE|ENTITY)', text, re.I):
-        raise ValueError('Unsupported XML declaration')
-    feed = ET.fromstring(text)
-    entries = sorted(feed.findall('{*}entry'), key=lambda e: e.findtext('{*}published'), reverse=True)
-    cells = []
-    for item in entries[:3]:
-        vid = item.findtext('{*}videoId')
-        if not re.fullmatch(r'[\w-]{11}', vid, re.ASCII):
-            raise ValueError('Invalid video ID')
-        raw_title = (item.findtext('{*}title') or '').strip()
-        if not raw_title:
-            raise ValueError('Missing video title')
-        title = html.escape(raw_title.partition('｜')[0].strip() or raw_title)
-        cells.append(f'<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v={vid}"><img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" width="100%" alt=""><br>{title}</a></td>')
-    if len(cells) != 3:
-        raise ValueError('Incomplete feed')
-    p = Path('README.md')
-    before, sep, rest = p.read_text(encoding='utf8').partition('<!-- releases -->')
-    _, end, after = rest.partition('<!-- /releases -->')
-    if not sep or not end:
-        raise ValueError('Missing release markers')
-    p.write_text(before + sep + '\n<table><tr>\n' + '\n'.join(cells) + '\n</tr></table>\n' + end + after, encoding='utf8')
 
 
 def activity():
@@ -104,11 +75,4 @@ def activity():
 
 
 if __name__ == '__main__':
-    failed = False
-    for update in (videos, activity):
-        try:
-            update()
-        except Exception as exc:
-            print(update.__name__, exc)
-            failed = True
-    sys.exit(int(failed))
+    activity()

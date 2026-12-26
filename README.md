@@ -26,17 +26,9 @@
 
 **[3분 안에 시작하기](https://github.com/JadeJung15/Codex-Workspace-Kit#3분-안에-시작하기)** · [한국어 가이드](https://github.com/JadeJung15/Codex-Workspace-Kit/blob/stable/docs/guide.md) · [English guide](https://github.com/JadeJung15/Codex-Workspace-Kit/blob/stable/docs/english.md)
 
-## 🎧 SunoFox · 최근 세 곡
+## 🎧 SunoFox
 
 <a href="https://www.youtube.com/@SunoFox"><img src="https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/studio/radio.svg" width="100%" alt="SunoFox 채널에서 음악 듣기"></a>
-
-<!-- releases -->
-<table><tr>
-<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=rnP6VTxe8M8"><img src="https://i.ytimg.com/vi/rnP6VTxe8M8/mqdefault.jpg" width="100%" alt=""><br>내 검술을 모두 읽는 적 앞에서 배운 동작을 버렸다</a></td>
-<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=uxVL2IvOmZk"><img src="https://i.ytimg.com/vi/uxVL2IvOmZk/mqdefault.jpg" width="100%" alt=""><br>ガラスの街の最後の扉は、私が開ける</a></td>
-<td width="33%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=PF7SO93Qx84"><img src="https://i.ytimg.com/vi/PF7SO93Qx84/mqdefault.jpg" width="100%" alt=""><br>날 버린 기사단에게 돌아갔다</a></td>
-</tr></table>
-<!-- /releases -->
 
 <p align="center">
   <a href="https://www.youtube.com/@SunoFox"><strong>YouTube</strong></a>　·　
