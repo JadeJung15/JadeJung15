@@ -28,8 +28,6 @@
 
 ## 🎧 SunoFox
 
-<a href="https://www.youtube.com/@SunoFox"><img src="https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/studio/radio.svg" width="100%" alt="SunoFox 채널에서 음악 듣기"></a>
-
 <p align="center">
   <a href="https://www.youtube.com/@SunoFox"><strong>YouTube</strong></a>　·　
   <a href="https://sunofox.com/">SunoFox</a>　·　
