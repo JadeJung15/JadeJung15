@@ -5,15 +5,14 @@
 <h1 align="center">제이드의 작업실</h1>
 
 <p align="center">
-  어제 하던 일을 이어 갈 도구를 만들고, 오늘 남긴 커밋으로 픽셀 마을을 가꿉니다.<br>
+  안녕하세요, 제이드입니다. Codex로 작업할 때 쓰는 도구를 만듭니다.<br>
   음악을 만들 때는 <strong>SunoFox</strong>라는 이름을 씁니다.
 </p>
 
-<p align="center"><em>I build tools for picking up where I left off, turn commits into pixel villages, and make music as SunoFox.</em></p>
+<p align="center"><em>I build tools for working with Codex and make music as SunoFox.</em></p>
 
 <p align="center">
   <a href="https://github.com/JadeJung15/Codex-Workspace-Kit"><strong>개발 도구</strong></a>　·　
-  <a href="https://jadejung15.github.io/SNFX-World/?lang=ko"><strong>마을 입장</strong></a>　·　
   <a href="https://www.youtube.com/@SunoFox"><strong>음악 듣기</strong></a>
 </p>
 
@@ -26,23 +25,6 @@
 > Portfolio 인계 기록을 읽고 어제 고른 사진으로 첫 화면을 만들어 주세요. 결과와 다음에 할 일 한 가지만 기록해 주세요.
 
 **[3분 안에 시작하기](https://github.com/JadeJung15/Codex-Workspace-Kit#3분-안에-시작하기)** · [한국어 가이드](https://github.com/JadeJung15/Codex-Workspace-Kit/blob/stable/docs/guide.md) · [English guide](https://github.com/JadeJung15/Codex-Workspace-Kit/blob/stable/docs/english.md)
-
-## 🌱 SNFX World
-
-GitHub 활동을 작은 마을로 바꾸고, 반려동물과 지낼 방을 꾸며 보세요. 아래 그림을 누르면 각 장소로 이동합니다. 마음에 드는 장면은 내 프로필 README에도 걸 수 있어요.
-
-<p align="center">
-  <a href="https://jadejung15.github.io/SNFX-World/profile/"><img width="32%" src="https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/world/profile.svg" alt="보리와 픽셀 마을 만들기"></a>
-  <a href="https://jadejung15.github.io/SNFX-World/pet/"><img width="32%" src="https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/world/pet.svg" alt="나비와 반려동물 만나기"></a>
-  <a href="https://jadejung15.github.io/SNFX-World/room/"><img width="32%" src="https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/world/room.svg" alt="나만의 방 꾸미기"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/JadeJung15/SNFX-World"><strong>소스 코드</strong></a>　·　
-  <a href="https://jadejung15.github.io/SNFX-World/?lang=ko">한국어</a>　·　
-  <a href="https://jadejung15.github.io/SNFX-World/?lang=en">English</a>　·　
-  <a href="https://jadejung15.github.io/SNFX-World/?lang=ja">日本語</a>
-</p>
 
 ## 🎧 SunoFox · 최근 세 곡
 
