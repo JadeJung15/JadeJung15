@@ -1,26 +1,52 @@
-# Jade · 제이드
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/world/jade.svg" width="100%" alt="Hi, I’m Jade! Level 1 Earthling · 보리, 나비, 모찌, 두부와 함께하는 제이드">
+</p>
 
-I build tools for picking up where I left off, turn GitHub activity into pixel villages, and make music as SunoFox.
+<h1 align="center">제이드의 작업실</h1>
 
-안녕하세요, 제이드입니다. 제가 만든 도구로 작업을 정리하고, GitHub 활동을 픽셀 마을로 그립니다. 음악을 만들 때는 **SunoFox**라는 이름을 씁니다.
+<p align="center">
+  어제 하던 일을 이어 갈 도구를 만들고, 오늘 남긴 커밋으로 픽셀 마을을 가꿉니다.<br>
+  음악을 만들 때는 <strong>SunoFox</strong>라는 이름을 씁니다.
+</p>
 
-[개발 도구](https://github.com/JadeJung15/codex-workspace-kit) · [픽셀 마을 방문](https://jadejung15.github.io/SNFX-World/?lang=ko) · [음악 듣기](https://www.youtube.com/@SunoFox)
+<p align="center"><em>I build tools for picking up where I left off, turn commits into pixel villages, and make music as SunoFox.</em></p>
 
-[![Jade’s studio with Bori at the piano, Nabi, Mochi and Dubu](https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/studio/studio.svg)](https://jadejung15.github.io/SNFX-World/)
+<p align="center">
+  <a href="https://github.com/JadeJung15/Codex-Workspace-Kit"><strong>개발 도구</strong></a>　·　
+  <a href="https://jadejung15.github.io/SNFX-World/?lang=ko"><strong>마을 입장</strong></a>　·　
+  <a href="https://www.youtube.com/@SunoFox"><strong>음악 듣기</strong></a>
+</p>
 
-## Codex Workspace Kit
+## 🧰 Codex Workspace Kit
 
-Windows에서 프로젝트별로 파일과 진행 기록을 정리하는 Python 도구입니다. 새 Codex 채팅을 열면 지난 작업의 인계 기록을 바탕으로 다음 단계부터 시작할 수 있습니다.
+새 채팅에서도 어제 멈춘 곳부터 시작하고 싶어 만들었습니다. Windows에서 프로젝트별로 파일과 진행 상황을 정리하고, 백업을 검증하는 Python 도구입니다.
 
-[Python 도구 살펴보기](https://github.com/JadeJung15/codex-workspace-kit) · [English guide](https://github.com/JadeJung15/codex-workspace-kit/blob/stable/docs/english.md)
+예를 들어 사진 포트폴리오를 만들던 중이라면, 다음 날 Codex에 이렇게 요청합니다.
 
-## SNFX World
+> Portfolio 인계 기록을 읽고 어제 고른 사진으로 첫 화면을 만들어 주세요. 결과와 다음에 할 일 한 가지만 기록해 주세요.
 
-GitHub 활동을 작은 마을로 바꿔 보세요. 반려동물을 고르고 방을 꾸민 다음, 마음에 든 장면을 README에 걸어 둘 수 있습니다.
+**[3분 안에 시작하기](https://github.com/JadeJung15/Codex-Workspace-Kit#3분-안에-시작하기)** · [한국어 가이드](https://github.com/JadeJung15/Codex-Workspace-Kit/blob/stable/docs/guide.md) · [English guide](https://github.com/JadeJung15/Codex-Workspace-Kit/blob/stable/docs/english.md)
 
-[마을 만들기](https://jadejung15.github.io/SNFX-World/profile/) · [반려동물 만나기](https://jadejung15.github.io/SNFX-World/pet/) · [방 꾸미기](https://jadejung15.github.io/SNFX-World/room/) · [Source](https://github.com/JadeJung15/SNFX-World)
+## 🌱 SNFX World
 
-## SunoFox · 최근 세 곡
+GitHub 활동을 작은 마을로 바꾸고, 반려동물과 지낼 방을 꾸며 보세요. 아래 그림을 누르면 각 장소로 이동합니다. 마음에 드는 장면은 내 프로필 README에도 걸 수 있어요.
+
+<p align="center">
+  <a href="https://jadejung15.github.io/SNFX-World/profile/"><img width="32%" src="https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/world/profile.svg" alt="보리와 픽셀 마을 만들기"></a>
+  <a href="https://jadejung15.github.io/SNFX-World/pet/"><img width="32%" src="https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/world/pet.svg" alt="나비와 반려동물 만나기"></a>
+  <a href="https://jadejung15.github.io/SNFX-World/room/"><img width="32%" src="https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/world/room.svg" alt="나만의 방 꾸미기"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JadeJung15/SNFX-World"><strong>소스 코드</strong></a>　·　
+  <a href="https://jadejung15.github.io/SNFX-World/?lang=ko">한국어</a>　·　
+  <a href="https://jadejung15.github.io/SNFX-World/?lang=en">English</a>　·　
+  <a href="https://jadejung15.github.io/SNFX-World/?lang=ja">日本語</a>
+</p>
+
+## 🎧 SunoFox · 최근 세 곡
+
+<a href="https://www.youtube.com/@SunoFox"><img src="https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/studio/radio.svg" width="100%" alt="SunoFox 채널에서 음악 듣기"></a>
 
 <!-- releases -->
 <table><tr>
@@ -30,11 +56,15 @@ GitHub 활동을 작은 마을로 바꿔 보세요. 반려동물을 고르고 �
 </tr></table>
 <!-- /releases -->
 
-[YouTube에서 더 듣기](https://www.youtube.com/@SunoFox) · [SunoFox](https://sunofox.com/) · [Instagram](https://www.instagram.com/sunofox_/)
+<p align="center">
+  <a href="https://www.youtube.com/@SunoFox"><strong>YouTube</strong></a>　·　
+  <a href="https://sunofox.com/">SunoFox</a>　·　
+  <a href="https://www.instagram.com/sunofox_/">Instagram</a>
+</p>
 
 <details>
-<summary>GitHub 활동 기록</summary>
+<summary><strong>📅 Jade’s quest log · GitHub 활동 기록</strong></summary>
 
-![Jade’s contribution garden](https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/activity.svg)
+![Jade의 GitHub 활동 달력](https://raw.githubusercontent.com/JadeJung15/JadeJung15/main/assets/activity.svg)
 
 </details>
